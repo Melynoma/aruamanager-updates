@@ -8,6 +8,47 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.55
+
+**Coming from 3.4.26 or earlier? Switch to the installer once**
+AruaManager now installs and updates itself. Download **AruaManager-win-Setup.exe** from the
+download page and run it once - your accounts and settings carry across. After that, every
+update is one click on **Update Now**, and your pinned shortcuts keep working. See 3.4.27 below
+for the details.
+
+**Keybinds pad: a vertical bar, and on/off buttons for your hotkeys**
+- The grid size now goes down to a single column - **1 x 4** up to **1 x 16** - for a bar of keys
+  down the side of your screen, and a new **Tiny icons** size keeps it slim.
+- A pad button can now be **Turn on/off** for Cleric Helper, Loot Tracker, No Thumbs or **All
+  tools**. It switches those keyboard hotkeys on or off (so the keys work normally in chat or other
+  programs) and shows green while they're on, amber while they're off. Find them at the bottom of
+  each cell's list.
+- Using those instead? Untick **Hotkeys menu in the pad's title bar** for a narrower pad.
+- The pad's list now starts with your macros, and the "Click a key to send it" line is gone - the
+  line under the buttons only appears to tell you what just happened.
+- No Thumbs' **How to use** covers all of this.
+
+**Cleric overlay: heal someone other than the leader**
+The new **HEAL** handle on the overlay's right edge lists your ticked targets. Pick one and Heal
+Leader and Auto-Heal Target cast Cure on them instead (handy for keeping a tank up for a while) -
+the cleric still follows the leader afterwards. Pick the leader again, or restart, to go back.
+
+**Cleric overlay: narrower sizes**
+**Small** now makes the overlay narrower rather than shrinking everything, and the new **Compact**
+size is half the width. Button names that don't fit go onto a second line.
+
+**Timers: real start times, and timers at a clock time**
+- The Upcoming Events list shows when each event starts in server time and in your own time, so
+  events that repeat under the same name read as a schedule. Choose whether the overlays show a
+  countdown, server time or local time.
+- A custom timer can now go off **at** a server or local clock time ("17:32") as well as **in** a
+  set time, and editing one lets you change the time left without restarting it.
+
+**Appearance: Glass and Match game**
+- **Glass** (Options > Appearance, Windows 11) gives the window a frosted Mica or see-through
+  Acrylic background.
+- **Match game** makes an AruaManager theme in the colours of one of the game's window themes.
+
 ## 3.4.54
 
 **Coming from 3.4.26 or earlier? Switch to the installer once**
