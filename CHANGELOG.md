@@ -8,6 +8,34 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.56
+
+**The app can now be shown in Spanish**
+Options has a new **Language** section. Pick **Espanol** and the buttons, labels, tabs and
+tooltips switch to Spanish; pick **English** to switch straight back. The Info tab shows a
+Spanish version of the guide too. It is there to help players who do not read English
+comfortably - the wording will not always be perfect, and game terms people actually say in
+English (Cleric, buff, Bonfire, zuly) are left alone on purpose. Nothing about how the app
+behaves changes with the language, and log files stay in English so problems can still be
+diagnosed.
+
+**Oro droptable: when each drop starts, not just how long until it**
+The Coming Up list now shows each drop's start time in **server time** and in **your own local
+time**, next to the countdown - the same three columns the event list has always had, so both
+tables read the same way. Which boss drops there comes first in the row.
+
+**Options is a little tidier**
+The theme picker and the **Create / edit a theme** button now sit on the same line instead of
+stacked, so the Appearance section takes up less room.
+
+**Smaller things**
+- Switching the language back to English now updates every tab, including ones you had not
+  opened yet
+- The **New Account**, **New Party** and **Import XML** buttons no longer show a stray
+  underscore before the text
+
+---
+
 ## 3.4.55
 
 **Coming from 3.4.26 or earlier? Switch to the installer once**
