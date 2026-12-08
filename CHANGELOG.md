@@ -8,6 +8,22 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.58
+
+**Spanish: the dropdowns read properly again**
+With Espanol selected, some dropdown boxes showed the English wording until you opened
+them - a size box reading "Medium" with "Mediano" only appearing in the list. The closed
+box and the list now agree, everywhere. The How to use guides are in Spanish too, and the
+Glass look redraws correctly when you change theme.
+
+**Parties: Minimal info**
+The Parties tab has a new **Minimal info** tickbox. Ticked, each member line shows just the
+account and character name and hides the install location, resolution, window position and
+monitor - handy when a party has several members and the lines wrap on a narrow window.
+Untick it to see everything again.
+
+---
+
 ## 3.4.56
 
 **The app can now be shown in Spanish**
