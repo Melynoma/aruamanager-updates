@@ -8,6 +8,36 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.59
+
+**Theme Editor is now open to everyone**
+The Theme Editor tab is no longer limited to AruaAssistance holders. Turn it on from
+Options > Tab Visibility if you don't see it.
+
+**Five ready-made themes to start from**
+The Theme Editor comes with five starter looks - Default, Ember, Neon, Glass and Boxy -
+covering square, lightly rounded and rounded tabs. Pick one as a base to build your own, or
+"Add to game" to use it as-is. The base list now puts Default first and marks a starter the
+game doesn't have yet.
+
+**Overlays can snap together**
+Each floating overlay's title bar has a new magnet button, left of the ghost. Turn it on and
+dragging the overlay snaps its edges flush against your other overlays - top, bottom or side -
+so you can line them up into a tidy stack or row. Drag the top (or left-most) overlay of a
+snapped group and the whole group moves together. Each overlay remembers whether its magnet
+is on.
+
+**Tidier overlay title-bar buttons**
+The ghost and magnet buttons no longer show a stray box outline or a pale/yellow highlight
+when pressed - they now match your theme, with the ghost turning white and the magnet taking
+your accent colour when on.
+
+**Cleric: fixed a crash when two copies were open**
+Opening the Cleric overlay in two AruaManager windows at once could crash with a "file in
+use" error. It no longer does.
+
+---
+
 ## 3.4.58
 
 **Spanish: the dropdowns read properly again**
