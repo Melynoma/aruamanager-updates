@@ -8,6 +8,16 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.60
+
+**The window remembers its size and position**
+AruaManager now reopens at the size and spot on screen you last left it at - including
+maximised - instead of always opening centred at its default size. It's on by default; turn
+it off with "Remember previous window sizes" in Options if you'd rather it always open the
+same way.
+
+---
+
 ## 3.4.59
 
 **Theme Editor is now open to everyone**
