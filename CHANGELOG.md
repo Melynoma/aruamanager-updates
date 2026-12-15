@@ -8,6 +8,21 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.62
+
+**Instance timers now match the real in-game schedule**
+The Elite, Nightmare, Veteran and Visitor instance countdowns on the Timers tab now use each
+instance's real times, which change from day to day through the week, instead of a rough repeating
+estimate. Every firing due in the next 24 hours shows as its own countdown.
+
+**Cleric helper: "Stop all" button**
+The Stop button at the top of the Cleric helper is now "Stop all" and stops everything the cleric
+is running in one press - casting, auto-heal (target and party), auto-bonfire and auto-recast -
+not just the current cast. It's always available now, so you can stop a running auto-heal even
+when nothing is mid-cast.
+
+---
+
 ## 3.4.61
 
 **Theme Editor works again after the latest Arua update**
