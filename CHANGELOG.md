@@ -8,6 +8,22 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.5.0
+
+**Theme Editor finds a fresh install every time**
+On a brand-new install - before you've opened a single theme in game - the Theme Editor could still
+say the folder "doesn't look like the Arua game folder" even when you picked the right one. It now
+recognises an Arua install from the game itself, not just from loose theme files that a fresh install
+hasn't created yet, and sets up the theme folder with the full set of starter themes for you. Picking
+the game folder, its Data folder, or the folder the game sits in all work.
+
+**The window remembers its size when you close it**
+Resize AruaManager and it now reopens at that size next time, instead of snapping back to the default.
+This also fixes the window shrinking a little on every launch when it lived on a second monitor that
+uses a different display scaling to your main one.
+
+---
+
 ## 3.4.62
 
 **Instance timers now match the real in-game schedule**
