@@ -8,6 +8,16 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.5.1
+
+**Theme Editor: "Fix window colours" works on a fresh install**
+On an install where the game keeps its window files packed away (a new install, before you've opened
+them), "Fix window colours" failed with "No such file" for windows like Clan, Community, the crafting
+windows and Fuse. It now writes the fixed versions straight into the game's UI folder for you, so the
+fix applies whether or not those files were already unpacked.
+
+---
+
 ## 3.5.0
 
 **Theme Editor finds a fresh install every time**
