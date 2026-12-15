@@ -8,6 +8,20 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.4.61
+
+**Theme Editor works again after the latest Arua update**
+The latest Arua update moved the game's UI files around, which left the Theme Editor unable to
+find the game - and any theme you made came out looking like the default. Both are fixed: the
+editor finds the game's new layout, sets up a starter theme for you automatically if your theme
+folder is empty, and themes you save now apply in-game properly.
+
+**The window remembers its position even when you quit from the tray**
+If you close AruaManager to the system tray and then exit from there, it now remembers where the
+window was, the same as a straight close did.
+
+---
+
 ## 3.4.60
 
 **The window remembers its size and position**
