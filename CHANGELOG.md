@@ -8,6 +8,22 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.7.0
+
+**Tag your accounts**
+Edit an account and pick its tags under Description. PVE, PVP, RB and Pilot are there to start with, and
+you can add your own or right-click one to delete it. An account can have as many as you like.
+
+**Find accounts by tag**
+Click in Search on the Accounts tab to see your tags, then click one to show only those accounts. Click
+more to narrow it down, like PVP and Pilot together. Typing a tag's name works too, and in New UI you can
+click the tags on an account's row.
+
+**See tags at a glance**
+In New UI, tags show in their own column. If you don't use them, untick Show tags in the ••• menu.
+
+---
+
 ## 3.6.0
 
 **A new look for Accounts**
