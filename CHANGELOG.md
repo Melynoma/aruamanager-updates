@@ -8,6 +8,51 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.6.0
+
+**A new look for Accounts**
+Click New UI at the top of the Accounts tab to see your accounts grouped by class. Fold away the
+classes you don't need, and drag them into the order you like. Click New UI again to go back to the
+original list. The app remembers how you left it.
+
+**Class, level, Karkia level and SoulBound for each character**
+Edit an account to set them. Class replaces the old note box. Karkia level goes from 0 to 40 and
+unlocks at level 228, and shows next to the level, like 228(40).
+
+**Sort accounts your way**
+In New UI, each class is sorted by level, highest first, with your favourites on top. Click Level to
+reverse it, or drag an account onto another to set your own order.
+
+**Show only what you need**
+The new ••• menu can hide the level, account name, alias or AruaGuard button for a slimmer list, hide
+Visitors and characters with no class, and hide SoulBound characters or show only those.
+
+**Make a party by dragging**
+Drag characters into the box at the bottom of Accounts, give the party a name and save it. A link then
+takes you straight to setting its location, resolution and position.
+
+**A new look for Parties too**
+New UI on the Parties tab shows each party as a card you can fold away or drag into order. Its •••
+menu shows or hides each member's account name, location, window size and position.
+
+**No need to retype your password**
+When you edit an account, leave the password blank to keep the one you already saved.
+
+**More of the app in Spanish**
+Everything new here is available in Spanish, along with several Options settings that were still in
+English.
+
+**Changes are saved straight away**
+Adding, editing, moving or deleting accounts and parties is now saved at once, not only when you close
+AruaManager. If you had two copies open, closing the older one could undo your changes; it no longer
+does. Accounts and parties restored from a backup are no longer overwritten as the app closes either.
+
+**Tidier Options**
+Default server, Show logins and Move logins now have their own section at the top, and Streamer Mode
+has its own section too.
+
+---
+
 ## 3.5.1
 
 **Theme Editor: "Fix window colours" works on a fresh install**
