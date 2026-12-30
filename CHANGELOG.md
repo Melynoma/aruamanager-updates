@@ -8,6 +8,18 @@ Written for players — what changed and what it means for you, not how it was b
 
 ---
 
+## 3.7.1
+
+**Storage Viewer shows the right items again**
+After a recent game update, Storage Viewer showed wrong items and huge quantities. It now reads your
+storage correctly. Anything saved since the game update may still look wrong, so open storage once on
+each character to refresh it.
+
+**Two more item names**
+Boosted Muse Bonnet and Karkian Coin now show by name instead of a number.
+
+---
+
 ## 3.7.0
 
 **Tag your accounts**
